@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a5bf5fc5-b18c-4267-8eaa-aa08a9598717">
+  <name>Extension</name>
+  <synonym>
+    <key>ru</key>
+    <value>Extension</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="07a0252f-ad6f-4f7e-86fe-8d4fd6cf4882"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="727a8248-de36-42b7-8aea-237851375412"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="79d44df8-72af-4a52-8d46-09f09dcd7a53"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="dd4b4089-de36-4a8b-b403-ff3da594787d"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="4400d5cc-6f79-4fb8-9021-41970dfd072c"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="b0bab136-228a-4f4d-aa99-758d36bc663d"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="6304b688-f95b-4b45-a44b-d4edf61bc02d"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>Ext_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.5.1</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Ext_ОсновнаяРоль</defaultRoles>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <roles>Role.Ext_ОсновнаяРоль</roles>
+</mdclass:Configuration>
