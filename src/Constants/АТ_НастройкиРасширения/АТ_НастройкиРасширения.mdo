@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d09b5f1d-335a-4d74-b2e0-4caf629fa88d">
+  <producedTypes>
+    <managerType typeId="395ae7a1-dacf-431e-8a7b-d4c9ba387af1" valueTypeId="99a9d97f-ebaf-4b43-9742-57869fb7e363"/>
+    <valueManagerType typeId="27b02e32-7963-4016-bec6-6b5fd897226a" valueTypeId="01f1a6ec-ece2-4382-bb71-4ef45e79ef6b"/>
+    <valueKeyType typeId="0c84e3f2-fc00-4477-b649-058bcada2ed2" valueTypeId="8a5785b6-86f5-4d1f-9328-b43348d88ba1"/>
+  </producedTypes>
+  <name>АТ_НастройкиРасширения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки расширения (Тестирование API)</value>
+  </synonym>
+  <type>
+    <types>ValueStorage</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

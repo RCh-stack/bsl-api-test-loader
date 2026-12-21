@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08298da6-9472-48e0-abe8-7782017702ef">
+  <name>АТ_ТестированиеAPI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестирование API</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Constant.АТ_НастройкиРасширения</content>
+</mdclass:Subsystem>

@@ -1,0 +1,33 @@
+# 1C:EDT / Eclipse workspace & build artifacts
+.metadata/
+.recommenders/
+.bsl-language-server/
+bin/
+build/
+out/
+dist/
+
+# 1C compiled files & temporary files
+*.cfe
+*.cf
+*.epf
+*.erf
+*.dt
+*.1cd
+*.lgf
+*.lgp
+*.log
+*.tmp
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Other
+docs/
+examples/
