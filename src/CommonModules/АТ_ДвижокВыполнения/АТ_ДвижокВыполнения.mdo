@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f94c0d59-aa23-4ef0-940e-0e2b85a5e312">
+  <name>АТ_ДвижокВыполнения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движок выполнения API (AT)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -3,7 +3,7 @@
   <name>АТ_ТестированиеAPI</name>
   <synonym>
     <key>ru</key>
-    <value>Тестирование API интеграций</value>
+    <value>Тестирование API интеграций (AT)</value>
   </synonym>
   <objectBelonging>Adopted</objectBelonging>
   <extension xsi:type="mdclassExtension:ConfigurationExtension">
@@ -11,8 +11,6 @@
     <usePurposes>Checked</usePurposes>
     <commandInterface>Extended</commandInterface>
     <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
-    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
-    <compatibilityMode>Checked</compatibilityMode>
     <defaultRoles>Extended</defaultRoles>
   </extension>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="07a0252f-ad6f-4f7e-86fe-8d4fd6cf4882"/>
@@ -32,8 +30,15 @@
   <defaultRoles>Role.АТ_ОсновнаяРоль</defaultRoles>
   <interfaceCompatibilityMode>Taxi</interfaceCompatibilityMode>
   <compatibilityMode>8.3.27</compatibilityMode>
-  <version>0.0.1</version>
+  <version>0.1.0</version>
   <subsystems>Subsystem.АТ_ТестированиеAPI</subsystems>
   <roles>Role.АТ_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.АТ_JSONИнструменты</commonModules>
+  <commonModules>CommonModule.АТ_ДвижокВыполнения</commonModules>
   <constants>Constant.АТ_НастройкиРасширения</constants>
+  <catalogs>Catalog.АТ_Окружения</catalogs>
+  <catalogs>Catalog.АТ_Коллекции</catalogs>
+  <catalogs>Catalog.АТ_Запросы</catalogs>
+  <dataProcessors>DataProcessor.АТ_РабочееМестоТестированияAPI</dataProcessors>
+  <informationRegisters>InformationRegister.АТ_ИсторияПрогонов</informationRegisters>
 </mdclass:Configuration>

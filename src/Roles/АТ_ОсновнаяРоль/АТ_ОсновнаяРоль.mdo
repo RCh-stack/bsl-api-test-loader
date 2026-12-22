@@ -3,6 +3,6 @@
   <name>АТ_ОсновнаяРоль</name>
   <synonym>
     <key>ru</key>
-    <value>Основная роль (Тестирование API)</value>
+    <value>Основная роль (AT)</value>
   </synonym>
 </mdclass:Role>

@@ -8,7 +8,7 @@
   <name>АТ_НастройкиРасширения</name>
   <synonym>
     <key>ru</key>
-    <value>Настройки расширения (Тестирование API)</value>
+    <value>Настройки расширения (AT)</value>
   </synonym>
   <type>
     <types>ValueStorage</types>

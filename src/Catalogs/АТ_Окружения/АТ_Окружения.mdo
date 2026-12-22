@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7510fd60-5b96-477b-b851-1fd4acd91944">
+  <producedTypes>
+    <objectType typeId="dcd2aefe-e9b9-4447-99bb-1098a31761ae" valueTypeId="fff228b1-13af-4e2c-b98c-6f36b3fa93da"/>
+    <refType typeId="2fa67eea-559a-4fed-b64a-fd1bfc4182e7" valueTypeId="64546dde-3d04-4fc3-a51a-1f4cf8c54fca"/>
+    <selectionType typeId="a828715f-43c9-404b-b32f-785d8d7816dc" valueTypeId="1e122155-0a5e-4103-9259-5e775b933d50"/>
+    <listType typeId="76909718-ebea-4f9d-871f-571210df69a6" valueTypeId="62b9a5da-f9c8-456e-bf2c-b207d1a56afa"/>
+    <managerType typeId="6c4da75a-652c-4b48-bd25-b36e87e3bed4" valueTypeId="2bb8c0de-a712-474a-8248-046b9880da83"/>
+  </producedTypes>
+  <name>АТ_Окружения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Окружения API (AT)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АТ_Окружения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АТ_Окружения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="801ccdba-2b2f-435d-a02d-17395c2bbfec">
+    <name>БазовыйURL</name>
+    <synonym>
+      <key>ru</key>
+      <value>Базовый URL</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="47475e35-3d43-46e3-bdd6-f08e57b1a0fa">
+    <name>ТипАвторизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип авторизации</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>Нет</value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="8e0852dd-edb9-4d47-82d5-50f660e1ef9b">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="8e12d099-8ccf-41bd-914d-202f640d6fe2">
+    <name>Пароль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="82672ab2-fea2-45db-bf05-1e9c30905f95">
+    <name>Токен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токен / API Key</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="91c25e77-1181-4130-b517-371532c87684">
+    <name>ИмяЗаголовкаAPIKey</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя заголовка API Key</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value>X-API-Key</value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="b107d528-0f74-4347-ade1-f1116d6814f2">
+    <name>Таймаут</name>
+    <synonym>
+      <key>ru</key>
+      <value>Таймаут (сек)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>30</value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="aeff7a2e-097d-4bf3-9a85-207d16c6eb95">
+    <name>ИгнорироватьОшибкиSSL</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игнорировать ошибки SSL</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="1b9fca02-10bb-427c-8fe4-3b8df7faeebe">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <tabularSections uuid="262ef434-083b-47a7-b8c3-c246168b3fd2">
+    <producedTypes>
+      <objectType typeId="e6aada9a-02f2-46c5-96d7-2c60b945bc51" valueTypeId="a19668dc-48f8-4dfa-88a4-e966c6820bd8"/>
+      <rowType typeId="cb330aee-404f-49d3-bde1-2a580b4635bf" valueTypeId="e147a244-f93d-4f00-9b5e-4bfa649befb8"/>
+    </producedTypes>
+    <name>Переменные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Переменные окружения</value>
+    </synonym>
+    <attributes uuid="1f7e8887-c639-4127-a59f-074121b712ff">
+      <name>Ключ</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ключ</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="1e65acc9-017a-48f5-ae6b-04e5ff73fc7a">
+      <name>Значение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1000</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="cad3b233-ab06-4f39-8a75-b0e583fb59f8">
+      <name>Секрет</name>
+      <synonym>
+        <key>ru</key>
+        <value>Секрет</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="e150b5b8-0af9-4524-b2bf-7d6dacaf55f1">
+      <name>Активна</name>
+      <synonym>
+        <key>ru</key>
+        <value>Активна</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="b9bd328c-13be-4932-86c7-c4e5c6ea5187">
+    <producedTypes>
+      <objectType typeId="db529e5b-39b1-4e60-8ee4-f7d4937bcad3" valueTypeId="90d20bd7-dc00-4a02-8ddc-4cbc2f34271c"/>
+      <rowType typeId="4e3c6cc9-e1d3-4a73-b753-a74f9293c3aa" valueTypeId="c459491e-7e7b-40d1-98f4-a304cbc6939b"/>
+    </producedTypes>
+    <name>ЗаголовкиПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовки по умолчанию</value>
+    </synonym>
+    <attributes uuid="dbd71bd4-1882-42a8-a43f-1e8a2d2bc4c6">
+      <name>Имя</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="458d9235-901b-45e9-8f60-d60e706afbe2">
+      <name>Значение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1000</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="373288e0-8df1-468d-ad7d-b3788afb4a7c">
+      <name>Активен</name>
+      <synonym>
+        <key>ru</key>
+        <value>Активен</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

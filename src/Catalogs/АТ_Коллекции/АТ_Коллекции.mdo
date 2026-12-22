@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46579a77-a687-46eb-872c-b986a0c216ea">
+  <producedTypes>
+    <objectType typeId="867e6216-2b85-49b9-9c92-b54b166e0c93" valueTypeId="652e9306-f46a-4e06-9040-50375471f046"/>
+    <refType typeId="0ce9d3d9-86b8-4944-93c0-9a90dc85625f" valueTypeId="87a50f5e-e9e0-4e6d-911a-6b958cf90b76"/>
+    <selectionType typeId="2c60647d-5959-4dca-9df0-e64e5380fe0d" valueTypeId="d568e308-788a-4fc5-8718-85cd7f592358"/>
+    <listType typeId="21972399-db33-4017-8996-3abcc7c2e157" valueTypeId="3f71c9ab-d164-42da-b762-97d990fe0628"/>
+    <managerType typeId="99e9f0a0-8055-4d50-94b1-18827c3095fc" valueTypeId="1df59b74-aae3-41d3-9ec7-2c03777fb129"/>
+  </producedTypes>
+  <name>АТ_Коллекции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Коллекции API (AT)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АТ_Коллекции.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АТ_Коллекции.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="10d6242e-9de9-4a2c-994f-19ff46c20a62">
+    <name>ВерсияКонтракта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия контракта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="d8a7b6eb-17ba-4607-a23b-012aaac4ec38">
+    <name>БазовыйПуть</name>
+    <synonym>
+      <key>ru</key>
+      <value>Базовый путь</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="b5e4268b-f8b4-4dd5-ae5b-615523e9f8c0">
+    <name>ОкружениеПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окружение по умолчанию</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.АТ_Окружения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="92be0dec-354f-481f-9c3d-57dad5a37652">
+    <name>СпецификацияOpenAPI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спецификация OpenAPI</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e9a462e5-de34-43f4-a33b-3081d573cd00">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+</mdclass:Catalog>

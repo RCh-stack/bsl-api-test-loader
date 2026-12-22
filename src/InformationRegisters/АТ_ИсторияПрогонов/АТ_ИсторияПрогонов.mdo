@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfb1ede1-c755-4078-8545-9499c4d7c3d7">
+  <producedTypes>
+    <selectionType typeId="9c46579b-7ba8-43de-99c3-3c4c1bb0faba" valueTypeId="3f7afdbe-77c2-45e5-91bf-4db202ad1351"/>
+    <listType typeId="c8cc20b8-7001-4e70-ba6d-9750d83318e8" valueTypeId="bc1dea9a-d564-46f7-99dc-a0570a15325d"/>
+    <managerType typeId="de1551f6-bfe9-4065-95b5-df1635044c00" valueTypeId="239cd950-8639-4044-a4c9-1292531c28a1"/>
+    <recordSetType typeId="7ea597dd-9d59-4ba0-8f93-6338e7456ba1" valueTypeId="b7d42be1-2188-40cf-9030-ba4c6c44f01b"/>
+    <recordKeyType typeId="12d30dd3-7b25-4b6e-8452-8211f4392bac" valueTypeId="5ad1a5e2-0ea5-4516-8ed1-2274bc4c5267"/>
+    <recordType typeId="a76e3f7b-2ebf-46f5-a5fa-dae29ab10bbc" valueTypeId="5e321285-5652-4fac-8bbd-2ea336f27d88"/>
+    <recordManagerType typeId="a9518c13-0bb0-4f5b-b8c2-a0e0be55f391" valueTypeId="196e1361-8709-4245-8bef-d4a7c7fec697"/>
+  </producedTypes>
+  <name>АТ_ИсторияПрогонов</name>
+  <synonym>
+    <key>ru</key>
+    <value>История прогонов API (AT)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="068e7df8-d8b2-4ef3-b058-c937a5794f88">
+    <name>ДатаПрогона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата прогона</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3e6c0aa1-ed13-4e55-bba7-b3ea9f83220f">
+    <name>Запрос</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.АТ_Запросы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a7f44c56-c794-4a0d-8784-087c41277786">
+    <name>Окружение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окружение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.АТ_Окружения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="13e5c732-6a65-43a1-ace3-b3d706e7031e">
+    <name>МетодHTTP</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метод HTTP</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="6611a8cf-3bc7-43b3-bb65-c33f36347328">
+    <name>ПолныйURL</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полный URL</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="b469bf1a-e78c-4d73-8df5-b30948221711">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="42187807-31ad-4f5e-89be-da9462607a55">
+    <name>КодHTTP</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код HTTP</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="73b8a795-d433-4fd1-b1ec-0bdf2bafbd61">
+    <name>ДлительностьМс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Длительность (мс)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3879316d-7df6-46ef-8c74-9dd59888d3c4">
+    <name>ПользовательИБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь ИБ</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="19b0d520-bddf-4b22-b617-ba35a6d65c1a">
+    <name>ТекстОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="14269297-dac5-455d-9de5-930b6b0c3f08">
+    <name>ДанныеПрогона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные прогона</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="6675a956-053c-4855-b66b-0feea522aa94">
+    <name>ИдентификаторПрогона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор прогона</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

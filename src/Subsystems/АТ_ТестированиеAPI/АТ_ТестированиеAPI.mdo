@@ -3,9 +3,14 @@
   <name>АТ_ТестированиеAPI</name>
   <synonym>
     <key>ru</key>
-    <value>Тестирование API</value>
+    <value>Тестирование API (AT)</value>
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.АТ_РабочееМестоТестированияAPI</content>
+  <content>Catalog.АТ_Окружения</content>
+  <content>Catalog.АТ_Коллекции</content>
+  <content>Catalog.АТ_Запросы</content>
+  <content>InformationRegister.АТ_ИсторияПрогонов</content>
   <content>Constant.АТ_НастройкиРасширения</content>
 </mdclass:Subsystem>
